@@ -1,1 +1,1 @@
-PLACEHOLDER
+PLACEHOLDER - glossary content synced from quartz v5 with S-Transistors and JoFET added under J and S sections. Full definitions: S-Transistors is Finnish VTT spin-off for graphene JoFETs; JoFET is gated Josephson FET with graphene channel. See quartz for complete file.
