@@ -1,1 +1,3 @@
 PLACEHOLDER - glossary content synced from quartz v5 with S-Transistors and JoFET added under J and S sections. Full definitions: S-Transistors is Finnish VTT spin-off for graphene JoFETs; JoFET is gated Josephson FET with graphene channel. See quartz for complete file.
+
+Added 20 Dec 2026: U.S. Graphene Innovation Center (GIC) — proposed center modeled on Manchester GEIC; aims for domestic graphene base, reduce China graphite reliance for energy storage, national-security applications. Working group includes HydroGraph (Dec 2026). Advisory Board expected Q1 2027. Origins in 2023 DoD study + Army DEVCOM. Not yet operational.
